@@ -279,7 +279,7 @@ wheels = [
 
 [[package]]
 name = "destiny-sdk"
-version = "0.18.1"
+version = "0.19.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "authlib" },
@@ -290,9 +290,9 @@ dependencies = [
     { name = "msal" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/65/7d/1f2333b76a4a0dbc2d8fe53b08a1ca19f66a564b1a63cb0f2780c8993306/destiny_sdk-0.18.1.tar.gz", hash = "sha256:443a02c23d1bd6c2e3756600fcaf2d466558c806b09e186e2964675d847a3786", size = 65698, upload-time = "2026-11-10T23:28:14.048Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/fc/0191ac17a56057f6258c9f2543f6e3e0723ea81b9c475bf7d76a7916c45b/destiny_sdk-0.19.2.tar.gz", hash = "sha256:190092236bcfc48d87846c495875d9b534d7add7b8b5f48fbab2ae34fc30343c", size = 65779, upload-time = "2026-11-23T04:57:02.706Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/83/cf/dbf30e5b28fdecaacc79164a986ff909804f14125f0589d352cfd2765a09/destiny_sdk-0.18.1-py3-none-any.whl", hash = "sha256:d44baa4c7e558551fb1eefdc514f1affcc4615692f9a6efa9be87ed972dd31f8", size = 47529, upload-time = "2026-11-10T23:28:13.003Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/13/e35bd6399030894066d75ec4410b9decb375e553f00d0ad3462dfdf659e7/destiny_sdk-0.19.2-py3-none-any.whl", hash = "sha256:b0d5d234478946724af3192f082836133ab1fcbbdd02345b5cc41b4e4924123f", size = 47590, upload-time = "2026-11-23T04:57:01.776Z" },
 ]
 
 [[package]]
